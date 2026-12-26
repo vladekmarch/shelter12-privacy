@@ -30,9 +30,9 @@
     <article id="en" lang="en" class="policy-card">
       <p class="language-label">English</p>
       <h2>Privacy Policy — Shelter 12</h2>
-      <p class="effective-date">Effective date: 3 September 2026.</p>
+      <p class="effective-date">Effective date: 21 December 2026.</p>
       <h3>In short</h3>
-      <p>The game can be played as a guest without an account. An optional email account is required to buy Premium. There is no password: sign-in uses a one-time code. We show no ads, sell no data, and use no advertising identifiers.</p>
+      <p>The game can be played as a guest without an account. An optional email account is required to buy Premium. There is no password: sign-in uses a one-time code. We show no ads, sell no data, and use no advertising identifiers. Feedback can be sent anonymously; a reply email is optional.</p>
       <h3>What the game collects</h3>
       <ul>
         <li>The name entered when joining a room, which the other players can see.</li>
@@ -40,20 +40,27 @@
         <li>Random session keys used to return securely to a room or account.</li>
         <li>If you create an account: your email address, a random internal account ID, and Premium status.</li>
         <li>For purchases: the product, store, expiration, and renewal status. We never receive or store payment-card details.</li>
+        <li>For reliability diagnostics: the room code, player-entered names, app version and platform, disconnect and return events, foreground/background transitions, network type, connection availability, opened screens, technical identifiers of pressed controls, and a technical game summary. This journal does not record text entered into fields, card content visible on screen, or the code from an invite link. It also does not collect the IP address, Wi-Fi network name, carrier, or precise location.</li>
+        <li>For app crash diagnostics: the error type, a redacted message and stack trace, build and update version, device model, operating-system version, and crash status. Player names, room codes, email, session keys, request contents and breadcrumbs are not attached to a crash report.</li>
+        <li>If you contact us through the in-app feedback form: the message category and text, app language, app version and platform, plus a reply email only if you choose to provide one.</li>
       </ul>
       <p>The app does not collect your phone number, contacts, location, advertising identifiers, or data about other apps.</p>
       <h3>Camera</h3>
       <p>The camera is used only to scan a room QR code. The image is processed on the phone and is never uploaded or stored. The app does not request microphone access.</p>
       <h3>Storage and retention</h3>
-      <p>Game data is stored on a server in the European Union. A room and its data are deleted automatically 24 hours after the game ends; no game archive is kept.</p>
+      <p>Game data is stored on a server in the European Union. The room, access keys and full game state are deleted automatically 24 hours after the game ends.</p>
+      <p>A separate operator-only diagnostic summary is kept longer to investigate unfinished games and connection failures and to calculate aggregate product statistics. It can contain the room code, player-entered names, technical connection events, game outcome, opened screens and technical identifiers of pressed controls, but it does not contain session keys, account email or payment details. You can request deletion of that summary by providing the room code to the contact address below.</p>
       <p>Your account and email are kept until you delete the account. You can delete it in the app's account screen; the email is de-identified and all active account sessions are revoked. Deleting the account does not cancel a store subscription, which must be cancelled through App Store or Google Play.</p>
       <p>On-device keys are stored in iOS Keychain or Android EncryptedSharedPreferences. The server stores only cryptographic hashes of those keys.</p>
+      <p>Feedback is not stored in the game database. It is delivered to the support mailbox and kept there only as long as needed to review the report, reply when requested, and resolve the issue.</p>
+      <p>Technical crash reports are retained in Sentry according to the project settings and are not linked to a game or Premium account.</p>
       <h3>Service providers</h3>
       <ul>
         <li><strong>Apple App Store or Google Play</strong> processes payments and payment details.</li>
         <li><strong>RevenueCat</strong> receives the random account ID and purchase information to verify Premium. The game server independently queries RevenueCat; the app cannot grant Premium to itself.</li>
-        <li><strong>The email delivery provider (currently Resend)</strong> receives the email only to deliver a one-time sign-in code.</li>
-        <li><strong>Anthropic Claude</strong> receives a completed game's description and game-issued callsigns to write the finale. Entered names and email addresses are not sent. A personal Premium story is requested only after server-side subscription verification.</li>
+        <li><strong>The email delivery provider (currently Resend)</strong> receives an account email to deliver a one-time sign-in code. When you submit feedback, it also receives the feedback text and any optional reply email only to deliver that message to our support mailbox.</li>
+        <li><strong>Persistd and, depending on server configuration, Anthropic Claude</strong> receive a completed game's description and game-issued callsigns to write the finale. Entered names and email addresses are not sent. A personal Premium story is requested only after server-side subscription verification.</li>
+        <li><strong>Sentry</strong> receives a minimal technical report about a JavaScript or native crash so that we can diagnose its cause. User-data attachment and performance tracing are disabled.</li>
       </ul>
       <p>These providers process data under their own terms and privacy policies.</p>
       <h3>Children</h3>
@@ -67,9 +74,9 @@
     <article id="ru" lang="ru" class="policy-card">
       <p class="language-label">Русский</p>
       <h2>Политика конфиденциальности «Убежище 12»</h2>
-      <p class="effective-date">Дата вступления в силу: 3 сентября 2026 года.</p>
+      <p class="effective-date">Дата вступления в силу: 21 декабря 2026 года.</p>
       <h3>Коротко</h3>
-      <p>В игру можно играть гостем без аккаунта. Для покупки Premium нужен необязательный аккаунт по электронной почте. Пароля нет: вход подтверждается одноразовым кодом. Мы не показываем рекламу, не продаём данные и не используем рекламные идентификаторы.</p>
+      <p>В игру можно играть гостем без аккаунта. Для покупки Premium нужен необязательный аккаунт по электронной почте. Пароля нет: вход подтверждается одноразовым кодом. Мы не показываем рекламу, не продаём данные и не используем рекламные идентификаторы. Отзыв можно отправить анонимно; адрес для ответа указывается по желанию.</p>
       <h3>Что игра собирает</h3>
       <ul>
         <li>Имя, введённое при входе в комнату; его видят другие игроки.</li>
@@ -77,20 +84,27 @@
         <li>Случайные ключи сессий, которые позволяют безопасно вернуться в комнату или аккаунт.</li>
         <li>Если вы создаёте аккаунт: адрес электронной почты, внутренний случайный ID аккаунта и статус Premium.</li>
         <li>При покупке: продукт, магазин, срок действия и статус продления. Данные банковской карты мы не получаем и не храним.</li>
+        <li>Для диагностики надёжности: код комнаты, введённые игроками имена, версия и платформа приложения, факты отключений и возвратов, переходы приложения между активным и фоновым состоянием, тип сети, доступность соединения, открытые экраны, технические идентификаторы нажатых элементов управления и сводка партии. Текст, введённый в поля, содержимое карточек на экране и код из ссылки-приглашения в этот журнал не записываются. IP-адрес, имя Wi-Fi-сети, оператор связи и точное местоположение не собираются.</li>
+        <li>Для диагностики сбоев приложения: тип ошибки, очищенное сообщение и стек вызовов, версия сборки и обновления, модель устройства, версия операционной системы и факт аварийного завершения. К отчёту не добавляются имя игрока, код комнаты, почта, ключи сессии, содержимое запросов или журнал действий.</li>
+        <li>Если вы отправляете отзыв из приложения: категория и текст сообщения, язык, версия приложения и платформа, а также адрес для ответа, только если вы сами его укажете.</li>
       </ul>
       <p>Игра не собирает телефон, контакты, местоположение, рекламные идентификаторы или историю других приложений.</p>
       <h3>Камера</h3>
       <p>Камера используется только для чтения QR-кода комнаты. Изображение обрабатывается на телефоне, не загружается и не сохраняется. Микрофон приложение не запрашивает.</p>
       <h3>Где и как долго хранятся данные</h3>
-      <p>Данные партии хранятся на сервере в Европейском союзе. Комната и её данные удаляются автоматически через 24 часа после окончания игры; архива партий нет.</p>
+      <p>Данные партии хранятся на сервере в Европейском союзе. Комната, ключи доступа и полное игровое состояние удаляются автоматически через 24 часа после окончания игры.</p>
+      <p>Отдельная служебная диагностическая сводка хранится дольше, чтобы расследовать незавершённые партии, сбои соединения и считать агрегированную статистику продукта. Она доступна только оператору и может содержать код комнаты, введённые имена, технические события соединения, итог партии, открытые экраны и технические идентификаторы нажатых элементов, но не содержит ключи сессий, почту аккаунта или платёжные данные. Удаление этой сводки можно запросить по коду комнаты через адрес ниже.</p>
       <p>Аккаунт и почта хранятся, пока вы не удалите аккаунт. Удалить его можно внутри приложения на экране аккаунта: почта обезличивается, а все активные сессии отзываются. Удаление аккаунта само по себе не отменяет подписку — её нужно отменить в App Store или Google Play.</p>
       <p>Ключи на устройстве хранятся в iOS Keychain или Android EncryptedSharedPreferences. Сервер хранит только криптографические хэши ключей.</p>
+      <p>Отзывы не сохраняются в игровой базе. Они доставляются в почтовый ящик поддержки и хранятся только столько, сколько нужно для чтения сообщения, ответа по запросу и решения проблемы.</p>
+      <p>Технические отчёты о сбоях хранятся в Sentry в соответствии с настройками проекта и не связываются с игровым или Premium-аккаунтом.</p>
       <h3>Сторонние сервисы</h3>
       <ul>
         <li><strong>Apple App Store или Google Play</strong> обрабатывает оплату и платёжные данные.</li>
         <li><strong>RevenueCat</strong> получает случайный ID аккаунта и сведения о покупке, чтобы подтвердить Premium. Сервер игры независимо запрашивает статус у RevenueCat; приложение не может назначить себе Premium самостоятельно.</li>
-        <li><strong>Провайдер доставки почты (сейчас Resend)</strong> получает адрес только для отправки одноразового кода.</li>
-        <li><strong>Anthropic Claude</strong> получает описание завершённой партии и игровые позывные для написания финала. Введённые имена и адрес электронной почты не передаются. Личная Premium-история запрашивается только после серверной проверки подписки.</li>
+        <li><strong>Провайдер доставки почты (сейчас Resend)</strong> получает адрес для отправки одноразового кода. При отправке отзыва он также получает текст сообщения и необязательный адрес для ответа только для доставки в почтовый ящик поддержки.</li>
+        <li><strong>Persistd и, в зависимости от серверной конфигурации, Anthropic Claude</strong> получают описание завершённой партии и игровые позывные для написания финала. Введённые имена и адрес электронной почты не передаются. Личная Premium-история запрашивается только после серверной проверки подписки.</li>
+        <li><strong>Sentry</strong> получает минимальный технический отчёт о JavaScript- или нативном сбое, чтобы мы могли найти его причину. Отправка пользовательских данных и мониторинг производительности отключены.</li>
       </ul>
       <p>Эти сервисы обрабатывают данные по собственным условиям и политикам конфиденциальности.</p>
       <h3>Дети</h3>
